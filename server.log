@@ -1,0 +1,50 @@
+INFO:     Started server process [75999]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+✅ AncillaryRecommenderService initialized successfully
+
+======================================================================
+🛫  Flight Ancillary Recommender API
+======================================================================
+🌐  Server: http://0.0.0.0:8000
+📚  Docs: http://0.0.0.0:8000/docs
+🔧  Debug Mode: False
+🤖  AI Model: gemini-2.5-flash
+✅  Recommender Service: Ready
+======================================================================
+
+✅ AncillaryRecommenderService initialized successfully
+INFO:     127.0.0.1:55274 - "POST /recommend HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55369 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55369 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55346 - "POST /recommend HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55369 - "POST /recommend HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55369 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55346 - "POST /recommend HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55346 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55429 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55429 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55470 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55440 - "POST /recommend HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55545 - "POST /recommend HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55897 - "POST /recommend HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56299 - "POST /recommend HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:56299 - "POST /recommend HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:56299 - "POST /recommend HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:56299 - "POST /recommend HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:56335 - "POST /recommend HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:56335 - "POST /recommend HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:56335 - "POST /recommend HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:56335 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56335 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56335 - "POST /recommend HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56853 - "POST /recommend HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56978 - "POST /recommend HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57431 - "POST /recommend HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57920 - "POST /recommend HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58011 - "POST /recommend HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [75999]
